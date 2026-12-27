@@ -4,7 +4,7 @@
 </p><p align="center">
   <a href="https://robotics.gdrobot.workers.dev/"><strong>Robotics portfolio ↗</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/gaurav-desai-9bb562289/">LinkedIn</a>
+  
 </p><p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,ros,pytorch,linux,cmake" height="42" alt="C++, Python, ROS, PyTorch, Linux and CMake">
 </p>I build robotics software in C++ and Python. My favorite part is finding out where a good plan breaks down. What happens when a robot stalls halfway through an aisle, or a gripper closes a few centimeters short of a cube?
