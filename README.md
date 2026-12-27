@@ -1,106 +1,44 @@
-<h1 align="center">Hi 👋, I'm Gaurav Desai</h1>
+<h1 align="center">Hi 👋 I'm Gaurav Desai</h1><p align="center">
+  <strong>Robotics Software Engineer</strong><br>
+  Perception · Motion planning · Robot learning · Multi-robot systems
+</p><p align="center">
+  <a href="https://robotics.gdrobot.workers.dev/"><strong>Robotics portfolio ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/gaurav-desai-9bb562289/">LinkedIn</a>
+</p><p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,ros,pytorch,linux,cmake" height="42" alt="C++, Python, ROS, PyTorch, Linux and CMake">
+</p>I build robotics software in C++ and Python. My favorite part is finding out where a good plan breaks down. What happens when a robot stalls halfway through an aisle, or a gripper closes a few centimeters short of a cube?
 
-<h3 align="center">
-Software Engineer | Backend & Full Stack | AI/ML
-</h3>
+I use simulation and recorded sensor data to reproduce those failures and test what helps.
+Robotics projects
+FleetIQ · Coordinating warehouse robots
+Two robots approach a narrow aisle from opposite ends. I built a coordinator that holds one robot outside until it can confirm the other has fully cleared the aisle. If a robot falls behind, the fleet can replan.
 
-<p align="center">
-Backend-focused full-stack engineer building scalable systems and real-world AI products.
-<br/>
-Worked on low-latency trading pipelines processing 5M+ messages/day and shipped end-to-end apps using MERN + FastAPI.
-</p>
+Across three Gazebo scenarios, the robots completed 39 of 70 jobs with coordination, compared with 10 of 70 using independent navigation.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dgkans&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+C++17 ROS 2 Jazzy Nav2 Gazebo Space-time A* Conflict-Based Search
+ManipulationAI · Learning to pick and place
+I trained two policies on 200 demonstrations of a simulated Panda arm. One-step behavior cloning predicted individual commands more accurately offline, but Action Chunking with Transformers (ACT) completed more pick-and-place tasks.
 
----
+ACT succeeded in 30/30 held-out scenes with familiar cube positions for each of two training seeds. When I moved the cube to an unseen region, those scores fell to 10/30 and 11/30.
 
-## About Me
+Python PyTorch LeRobot MuJoCo Imitation learning ROS 2
+RoboMotion · Planning and controlling a robot arm
+I implemented forward and inverse kinematics, collision-aware motion planning and a 500 Hz torque controller for a simulated 7-DOF Franka Panda. RRT-Connect solved all 96 held-out planning problems. RRT solved 79.
 
-- 🌱 Currently learning more about AI/ML, distributed systems, and scalable backend architecture
-- 👨‍💻 Portfolio: [https://dgkans.github.io/gdtech-portfolio/](https://dgkans.github.io/gdtech-portfolio/)
-- 💬 Ask me about full-stack development, backend engineering, machine learning, and system design
-- ⚡ Fun fact: I am an astrophile
+C++17 Eigen MuJoCo RRT-Connect PD control Gravity compensation
+FusionTrack3D · Tracking objects in 3D
+I combined camera detections with LiDAR measurements to estimate where vehicles and pedestrians were and track them as the sensor platform moved. On two held-out scenes in nuScenes mini, I compared two ways of estimating object positions using the same set of detections. Mean absolute error fell from 2.23 m with a simple median baseline to 1.32 m with my object-center estimate.
 
----
+Python YOLO11n ONNX Runtime Camera–LiDAR fusion Kalman filtering Hungarian assignment
+Software engineering
+My backend work includes trading pipelines handling 5M+ messages a day. I also built TradeGuard, a Python and FastAPI gateway that checks AI-generated orders against risk limits before execution.
 
-## Connect with me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/gaurav-desai-9bb562289/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
-  </a>
-</p>
-
----
-
-## Languages and Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cs,go,js,ts,c,cpp" />
-</p>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,nextjs,tailwind,bootstrap" />
-</p>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,dotnet,django,fastapi,mysql,postgres,mongodb,redis" />
-</p>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,firebase,git,github" />
-</p>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=jenkins,linux,elasticsearch,grafana,figma,graphql" />
-</p>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vite,vitest,githubactions,cloudflare" />
-</p>
-
-**AI agents, LLMs & observability**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/Jaeger-66CFE3?style=for-the-badge&logo=jaeger&logoColor=white" alt="Jaeger" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
-  <img src="https://img.shields.io/badge/Neon%20Postgres-00E599?style=for-the-badge&logo=postgresql&logoColor=white" alt="Neon Postgres" />
-</p>
-
----
-
-## Featured Projects
-
-### [TradeGuard: Safety Gateway for AI Trading Agents](https://github.com/dgkans/TradeGuard) · [Live Demo](https://tradeguard-4c9.pages.dev)
-MCP safety gateway for LLM trading agents built with Python, LangGraph, FastAPI, PostgreSQL, and React/TypeScript. Every agent tool call passes a fail-closed pipeline (schema checks, trader risk limits, prompt-injection taint tracking, LLM-judged intent alignment) with human approval for large orders. A 100-scenario evaluation harness (900 runs) cut unsafe orders executed from 30 to 0, and the live multi-user paper-trading desk runs on real-time Finnhub prices with OpenTelemetry tracing and CI/CD to Render, Neon, and Cloudflare Pages.
-
-### [Transforming Real Estate with AI](https://github.com/dgkans/AI_Realestate) · [Live Demo](https://ai-realestate-khaki.vercel.app)
-AI-powered real estate platform built with MERN and FastAPI, using Random Forest and KNN models for property price prediction, comparable property analysis, and investment recommendations.
-
-### [BlogSpace](https://github.com/dgkans/BlogSpace) · [Live Demo](https://blog-space-nine-iota.vercel.app)
-MERN-stack blogging platform with REST APIs, JWT authentication, author dashboard, React Quill editor, autosave drafts, scheduled publishing, Cloudinary image uploads, search, filters, tags, reactions, comments, bookmarks, view tracking, and light/dark theme persistence.
-
-### [AetherVault](https://github.com/dgkans/AetherVaultBlockchain)
-Decentralized NFT auction and marketplace built on Ethereum with minting, fixed-price sales, auctions, analytics dashboards, Solidity, OpenZeppelin ERC-721, React, ethers.js, and IPFS.
-
-### [E-Adoption Portal](https://github.com/dgkans/EAdoptionPortal)
-Secure adoption management platform built with Java Spring Boot, SQL, and React, featuring role-based access, admin workflows, and real-time orphanage management.
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dgkans&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+Software portfolio · TradeGuard demo
+🔭 Away from the keyboard, I love astronomy.
+<details>
+<summary>GitHub activity</summary><p align="center">
+  <img src="https://streak-stats.demolab.com?user=dgkans&amp;theme=tokyonight&amp;hide_border=true" alt="Gaurav's GitHub contribution streak">
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=dgkans&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views">
+</p></details>
